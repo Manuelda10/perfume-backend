@@ -8,14 +8,20 @@
   "scripts": {
     "build": "npm run build -ws",
     "lint": "eslint . --ext .ts",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "dev:catalog": "npm -w packages/shared run build && npm -w packages/catalog-service run offline"
   },
   "devDependencies": {
-    "typescript": "^5.9.2",
+    "@serverless/typescript": "^4.18.2",
+    "@types/aws-lambda": "^8.10.152",
     "@types/node": "^24.3.1",
-    "eslint": "^9.35.0",
-    "@typescript-eslint/parser": "^8.42.0",
     "@typescript-eslint/eslint-plugin": "^8.42.0",
-    "prettier": "^3.6.2"
+    "@typescript-eslint/parser": "^8.42.0",
+    "eslint": "^9.35.0",
+    "prettier": "^3.6.2",
+    "serverless": "^4.18.2",
+    "serverless-esbuild": "^1.55.1",
+    "serverless-offline": "^14.4.0",
+    "typescript": "^5.9.2"
   }
 }
